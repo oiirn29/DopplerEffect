@@ -1,0 +1,25 @@
+# Unreal Engine build outputs
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/*DerivedDataCache*/
+
+# IDE junk
+.vs/
+.vscode/
+.idea/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# OS junk
+*.DS_Store
+Thumbs.db
+
+# Logs & crashes
+*.log
+*.dmp
+
+# Optional local stuff
+.env
